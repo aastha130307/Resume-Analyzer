@@ -24,7 +24,7 @@ const Home = ()=>{
     const formData = new FormData();
     formData.append("resume",resumeFile);
     formData.append("jobDescription",jobDescription);
-    const response = await fetch(`${import.meta.env.VITE_API_URL}`/analyze,{
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/analyze`,{
         method:"POST",
         body: formData,
     });

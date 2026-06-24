@@ -1,10 +1,15 @@
 import ResumeUpload from "./ResumeUpload";
 
+
 const Results = ({result}) => {
+    const API_URL=import.meta.env.VITE_API_URL;
     if(!result)return null;
-    const handleDownload = ()=>{
-        window.open(`http://localhost:5000/download-report?path=${result.pdfPath}`,"_blank");
-    }
+    const handleDownload = () => {
+    window.open(
+        `${API_URL}/download-report?path=${result.pdfPath}`,
+        "_blank"
+    );
+};
 
     return(
     <section className="max-w-6xl mx-auto mt-12 px-4">
