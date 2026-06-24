@@ -10,7 +10,12 @@ const path = require("path");
 
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin:[
+    "https://resume-analyzer-ecru-rho.vercel.app/",
+    "http://localhost:5173/"
+  ]
+}));
 
 const storage = multer.memoryStorage();
 
